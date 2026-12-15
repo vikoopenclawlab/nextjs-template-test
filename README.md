@@ -39,7 +39,6 @@ docker run -p 3000:3000 nextjs-template-test
 
 | Secret | Description |
 |--------|-------------|
-| `GHCR_TOKEN` | PAT with `write:packages` scope for GHCR login |
 | `KUBE_CONFIG` | Base64-encoded kubeconfig for k8s deploy |
 
 ## Image
